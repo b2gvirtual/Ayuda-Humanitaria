@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="es" class="h-full">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Red de emergencia — Plataforma ciudadana de ayuda ante el terremoto</title>
+    <meta name="description" content="Red ciudadana de emergencia: avisa que estás a salvo, busca personas y coordina ayuda tras el terremoto."/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        body { font-family: system-ui, -apple-system, sans-serif; }
+    </style>
+</head>
+<body class="min-h-full flex flex-col antialiased pb-16 bg-white text-stone-800">
+
+    <header class="border-b border-stone-200/80 bg-white/80 backdrop-blur sticky top-0 z-10">
+        <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
+            <a class="flex min-w-0 items-center gap-2" href="#">
+                <svg viewBox="0 0 36 24" class="h-7 w-9 shrink-0 rounded-sm" role="img" aria-label="Bandera de Venezuela"><rect width="36" height="8" fill="#ffcc00"></rect><rect y="8" width="36" height="8" fill="#00247d"></rect><rect y="16" width="36" height="8" fill="#cf142b"></rect><g fill="#fff"><path d="M0,-1L0.225,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.225,-0.309Z" transform="translate(7 12.6) scale(0.8)"></path><path d="M0,-1L0.225,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.225,-0.309Z" transform="translate(10.1 12) scale(0.8)"></path><path d="M0,-1L0.225,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.225,-0.309Z" transform="translate(13.1 11.5) scale(0.8)"></path><path d="M0,-1L0.225,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.225,-0.309Z" transform="translate(16.1 11.2) scale(0.8)"></path><path d="M0,-1L0.225,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.225,-0.309Z" transform="translate(19.9 11.2) scale(0.8)"></path><path d="M0,-1L0.225,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.225,-0.309Z" transform="translate(22.9 11.5) scale(0.8)"></path><path d="M0,-1L0.225,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.225,-0.309Z" transform="translate(25.9 12) scale(0.8)"></path><path d="M0,-1L0.225,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.225,-0.309Z" transform="translate(29 12.6) scale(0.8)"></path></g></svg>
+                <span class="truncate whitespace-nowrap text-lg font-bold tracking-tight">Red de emergencia</span>
+            </a>
+            <button class="inline-flex items-center gap-1.5 rounded-full bg-blue-50 px-3.5 py-1.5 text-sm font-medium text-blue-700 hover:bg-blue-100 disabled:opacity-60">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path><path d="M8 16H3v5"></path></svg>
+                Actualizar
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-1">
+        <div class="mx-auto max-w-5xl px-3 py-2 pb-8">
+            
+            <div class="no-scrollbar flex gap-2 overflow-x-auto pb-2">
+                <div class="flex min-w-[84px] flex-col items-center rounded-xl border px-3 py-2 border-stone-300 bg-stone-50">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#57534e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12.409 5.824c-.702.792-1.15 1.496-1.415 2.166l2.153 2.156a.5.5 0 0 1 0 .707l-2.293 2.293a.5.5 0 0 0 0 .707L12 15"></path><path d="M13.508 20.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5a5.5 5.5 0 0 1 9.591-3.677.6.6 0 0 0 .818.001A5.5 5.5 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5z"></path></svg>
+                    <span class="mt-1 text-xl font-bold tabular-nums leading-none">—</span><span class="mt-1 text-[11px] leading-tight text-stone-500">Fallecidos</span><span class="mt-0.5 text-[9px] font-medium uppercase tracking-wide text-stone-400">preliminar</span>
+                </div>
+                <div class="flex min-w-[84px] flex-col items-center rounded-xl border px-3 py-2 border-stone-300 bg-stone-50">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#e11d48" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10.01h.01"></path><path d="M10 14.01h.01"></path><path d="M14 10.01h.01"></path><path d="M14 14.01h.01"></path><path d="M18 6v12"></path><path d="M6 6v12"></path><rect x="2" y="6" width="20" height="12" rx="2"></rect></svg>
+                    <span class="mt-1 text-xl font-bold tabular-nums leading-none">—</span><span class="mt-1 text-[11px] leading-tight text-stone-500">Heridos</span><span class="mt-0.5 text-[9px] font-medium uppercase tracking-wide text-stone-400">preliminar</span>
+                </div>
+                <div class="flex min-w-[84px] flex-col items-center rounded-xl border px-3 py-2 border-stone-300 bg-stone-50">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 21 14 3"></path><path d="M20.5 21 10 3"></path><path d="M15.5 21 12 15l-3.5 6"></path><path d="M2 21h20"></path></svg>
+                    <span class="mt-1 text-xl font-bold tabular-nums leading-none">—</span><span class="mt-1 text-[11px] leading-tight text-stone-500">Refugiados</span><span class="mt-0.5 text-[9px] font-medium uppercase tracking-wide text-stone-400">preliminar</span>
+                </div>
+                <div class="flex min-w-[84px] flex-col items-center rounded-xl border px-3 py-2 border-stone-200 bg-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+                    <span class="mt-1 text-xl font-bold tabular-nums leading-none">—</span><span class="mt-1 text-[11px] leading-tight text-stone-500">Desaparecidos</span>
+                </div>
+                <div class="flex min-w-[84px] flex-col items-center rounded-xl border px-3 py-2 border-stone-200 bg-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                    <span class="mt-1 text-xl font-bold tabular-nums leading-none">—</span><span class="mt-1 text-[11px] leading-tight text-stone-500">A salvo</span>
+                </div>
+            </div>
+
+            <div class="no-scrollbar mt-2 flex gap-2 overflow-x-auto pb-1">
+                <a class="flex shrink-0 items-center gap-2 rounded-full border border-stone-200 bg-white px-3.5 py-2 text-sm font-medium text-stone-700 shadow-sm hover:bg-stone-50" href="#"><span class="grid h-6 w-6 place-items-center rounded-full bg-purple-50 text-purple-600">🔍</span>Desaparecidos</a>
+                <a class="flex shrink-0 items-center gap-2 rounded-full border border-stone-200 bg-white px-3.5 py-2 text-sm font-medium text-stone-700 shadow-sm hover:bg-stone-50" href="#"><span class="grid h-6 w-6 place-items-center rounded-full bg-red-50 text-red-600">🏥</span>En hospitales</a>
+                <a class="flex shrink-0 items-center gap-2 rounded-full border border-stone-200 bg-white px-3.5 py-2 text-sm font-medium text-stone-700 shadow-sm hover:bg-stone-50" href="#"><span class="grid h-6 w-6 place-items-center rounded-full bg-purple-50 text-purple-600">👶</span>Niños solos</a>
+                <a class="flex shrink-0 items-center gap-2 rounded-full border border-stone-200 bg-white px-3.5 py-2 text-sm font-medium text-stone-700 shadow-sm hover:bg-stone-50" href="#"><span class="grid h-6 w-6 place-items-center rounded-full bg-blue-50 text-blue-600">🛡️</span>A salvo</a>
+                <a class="flex shrink-0 items-center gap-2 rounded-full border border-stone-200 bg-white px-3.5 py-2 text-sm font-medium text-stone-700 shadow-sm hover:bg-stone-50" href="#"><span class="grid h-6 w-6 place-items-center rounded-full bg-green-50 text-green-600">📍</span>Puntos de ayuda</a>
+                <a class="flex shrink-0 items-center gap-2 rounded-full border border-stone-200 bg-white px-3.5 py-2 text-sm font-medium text-stone-700 shadow-sm hover:bg-stone-50" href="#"><span class="grid h-6 w-6 place-items-center rounded-full bg-pink-50 text-pink-600">🐾</span>Mascotas</a>
+            </div>
+
+            <div class="mt-4 rounded-2xl border border-stone-200 bg-white shadow-sm">
+                <div class="flex items-center gap-2 border-b border-stone-100 px-4 py-3">
+                    <span class="grid h-7 w-7 place-items-center rounded-full bg-blue-50 text-blue-600">✨</span>
+                    <span class="font-semibold">Asistente</span>
+                    <span class="text-xs text-stone-400">buscar persona por nombre o foto</span>
+                </div>
+                <div class="min-h-[150px] space-y-2.5 overflow-y-auto px-4 py-4">
+                    <span class="inline-block max-w-[88%] whitespace-pre-line rounded-2xl px-3.5 py-2.5 text-sm bg-stone-100 text-stone-800">Hola. Escribe el nombre de la persona que buscas o sube una foto, y te digo si está en hospitales, desaparecidos o a salvo.</span>
+                </div>
+                <div class="flex items-center gap-2 border-t border-stone-100 p-3">
+                    <input placeholder="Escribe un nombre para buscar…" class="h-12 flex-1 rounded-xl border border-stone-300 px-3.5 text-base focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                    <button class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-blue-600 text-white hover:bg-blue-700" aria-label="Buscar">🔍</button>
+                </div>
+            </div>
+
+            <div class="mx-auto mt-4 max-w-5xl space-y-4 px-1">
+                <section class="rounded-2xl border border-stone-200 bg-white p-5">
+                    <h2 class="flex items-center gap-2 text-xl font-bold tracking-tight">⚠️ Réplicas y sismos recientes</h2>
+                    <p class="mt-1 text-xs text-stone-500">Datos oficiales del USGS (Servicio Geológico de EE. UU.). Los sismos no se pueden predecir; aquí ves la actividad reciente.</p>
+                    <div class="mt-3 space-y-2"><p class="text-sm text-stone-400">Cargando datos...</p></div>
+                </section>
+
+                <section class="rounded-2xl border border-stone-200 bg-white p-5">
+                    <h2 class="flex items-center gap-2 text-xl font-bold tracking-tight">🏥 Hospitales en Caracas</h2>
+                    <div class="mt-3 grid gap-2 sm:grid-cols-2">
+                        <div class="rounded-xl border border-stone-200 p-3">
+                            <p class="text-sm font-medium text-stone-800">Hospital José Gregorio Hernández (Los Magallanes)</p>
+                            <a href="tel:02128707897" class="mt-1.5 inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-2.5 py-1 text-sm font-semibold text-rose-700 hover:bg-rose-100">📞 (0212) 870.78.97</a>
+                        </div>
+                        <div class="rounded-xl border border-stone-200 p-3">
+                            <p class="text-sm font-medium text-stone-800">Hospital Miguel Pérez Carreño (Bella Vista)</p>
+                            <a href="tel:02124728472" class="mt-1.5 inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-2.5 py-1 text-sm font-semibold text-rose-700 hover:bg-rose-100">📞 (0212) 472.84.72</a>
+                        </div>
+                        <div class="rounded-xl border border-stone-200 p-3">
+                            <p class="text-sm font-medium text-stone-800">Hospital Militar (San Martín)</p>
+                            <a href="tel:02124061241" class="mt-1.5 inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-2.5 py-1 text-sm font-semibold text-rose-700 hover:bg-rose-100">📞 (0212) 406.12.41</a>
+                        </div>
+                        <div class="rounded-xl border border-stone-200 p-3">
+                            <p class="text-sm font-medium text-stone-800">Hospital Periférico de Catia (Catia)</p>
+                            <a href="tel:02128702771" class="mt-1.5 inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-2.5 py-1 text-sm font-semibold text-rose-700 hover:bg-rose-100">📞 (0212) 870.27.71</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="rounded-2xl border border-stone-200 bg-white p-5">
+                    <h2 class="flex items-center gap-2 text-xl font-bold tracking-tight">🚨 Teléfonos de emergencia</h2>
+                    <div class="mt-4 space-y-4">
+                        <div>
+                            <h3 class="flex items-center gap-1.5 text-sm font-semibold text-stone-700">Emergencias (línea directa)</h3>
+                            <div class="mt-2 grid gap-2 sm:grid-cols-2 md:grid-cols-4">
+                                <div class="rounded-xl border border-stone-200 p-3"><p class="text-sm font-medium text-stone-800">Cantv (fijo)</p><a href="tel:171" class="mt-1.5 inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-2.5 py-1 text-sm font-semibold text-rose-700">171</a></div>
+                                <div class="rounded-xl border border-stone-200 p-3"><p class="text-sm font-medium text-stone-800">Movilnet</p><a href="tel:*1" class="mt-1.5 inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-2.5 py-1 text-sm font-semibold text-rose-700">*1</a></div>
+                                <div class="rounded-xl border border-stone-200 p-3"><p class="text-sm font-medium text-stone-800">Digitel</p><a href="tel:112" class="mt-1.5 inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-2.5 py-1 text-sm font-semibold text-rose-700">112</a></div>
+                                <div class="rounded-xl border border-stone-200 p-3"><p class="text-sm font-medium text-stone-800">Movistar</p><a href="tel:911" class="mt-1.5 inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-2.5 py-1 text-sm font-semibold text-rose-700">911</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="rounded-2xl border border-stone-200 bg-white p-5">
+                    <h2 class="flex items-center gap-2 text-xl font-bold tracking-tight">🛟 Guía rápida para la comunidad</h2>
+                    <p class="mt-1 text-sm text-stone-600">Acciones esenciales en las primeras horas. Compártelas con tus vecinos.</p>
+                    <ol class="mt-4 grid gap-2 sm:grid-cols-2">
+                        <li class="flex gap-3 rounded-xl bg-stone-50 p-3"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-blue-600 text-xs font-bold text-white">1</span><span class="text-sm text-stone-700">Ponte a salvo: aléjate de estructuras dañadas, vidrios y postes.</span></li>
+                        <li class="flex gap-3 rounded-xl bg-stone-50 p-3"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-blue-600 text-xs font-bold text-white">2</span><span class="text-sm text-stone-700">Revisa si tú y los tuyos están heridos. Da primeros auxilios.</span></li>
+                        <li class="flex gap-3 rounded-xl bg-stone-50 p-3"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-blue-600 text-xs font-bold text-white">3</span><span class="text-sm text-stone-700">Si hueles gas, cierra la llave y no enciendas nada.</span></li>
+                        <li class="flex gap-3 rounded-xl bg-stone-50 p-3"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-blue-600 text-xs font-bold text-white">4</span><span class="text-sm text-stone-700">No uses ascensores. Baja por las escaleras con cuidado.</span></li>
+                        <li class="flex gap-3 rounded-xl bg-stone-50 p-3"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-blue-600 text-xs font-bold text-white">5</span><span class="text-sm text-stone-700">Avisa que estás a salvo con un solo mensaje (no llames).</span></li>
+                    </ol>
+                    <a href="https://wa.me/?text=Gu%C3%ADa%20r%C3%A1pida%20tras%20el%20terremoto%20en%20Venezuela" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-2 rounded-xl bg-green-600 px-5 py-3 font-semibold text-white hover:bg-green-700">Compartir por WhatsApp</a>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <nav class="fixed inset-x-0 bottom-0 z-[2000] border-t border-stone-200 bg-white/95 backdrop-blur">
+        <div class="mx-auto flex w-full max-w-lg items-stretch">
+            <a class="flex min-w-0 flex-1 flex-col items-center gap-0.5 px-0.5 py-2 text-[9.5px] font-medium transition-colors text-blue-600" href="#"><span class="text-xl">🏠</span><span class="w-full truncate text-center leading-none">Inicio</span></a>
+            <a class="flex min-w-0 flex-1 flex-col items-center gap-0.5 px-0.5 py-2 text-[9.5px] font-medium transition-colors text-stone-500" href="#"><span class="text-xl">🔍</span><span class="w-full truncate text-center leading-none">Buscar</span></a>
+            <a class="flex min-w-0 flex-1 flex-col items-center gap-0.5 px-0.5 py-2 text-[9.5px] font-medium transition-colors text-stone-500" href="#"><span class="text-xl">🛡️</span><span class="w-full truncate text-center leading-none">A salvo</span></a>
+            <a class="flex min-w-0 flex-1 flex-col items-center gap-0.5 px-0.5 py-2 text-[9.5px] font-medium transition-colors text-stone-500" href="#"><span class="text-xl">👶</span><span class="w-full truncate text-center leading-none">Niños</span></a>
+            <a class="flex min-w-0 flex-1 flex-col items-center gap-0.5 px-0.5 py-2 text-[9.5px] font-medium transition-colors text-stone-500" href="#"><span class="text-xl">📍</span><span class="w-full truncate text-center leading-none">Puntos</span></a>
+            <a class="flex min-w-0 flex-1 flex-col items-center gap-0.5 px-0.5 py-2 text-[9.5px] font-medium transition-colors text-stone-500" href="#"><span class="text-xl">🐾</span><span class="w-full truncate text-center leading-none">Mascotas</span></a>
+            <a class="flex min-w-0 flex-1 flex-col items-center gap-0.5 px-0.5 py-2 text-[9.5px] font-medium transition-colors text-stone-500" href="#"><span class="text-xl">ℹ️</span><span class="w-full truncate text-center leading-none">Info</span></a>
+            <a class="flex min-w-0 flex-1 flex-col items-center gap-0.5 px-0.5 py-2 text-[9.5px] font-medium transition-colors text-stone-500" href="#"><span class="text-xl">🛟</span><span class="w-full truncate text-center leading-none">Ayuda</span></a>
+        </div>
+    </nav>
+
+</body>
+</html>
